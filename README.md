@@ -57,8 +57,8 @@
 
 ### ⭐ Recent Stars
 
+- [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) - Ultrafast x86-64 decompiler
 - [DannyMac180/skills](https://github.com/DannyMac180/skills) - AI agent skills created by me: Dan McAteer
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API
 - [IST-DASLab/GSQ-RCO-eval](https://github.com/IST-DASLab/GSQ-RCO-eval) - Evaluation guide for GSQ-RCO models on GPQA-Diamond, AIME25, and LiveCodeBench v6 using vLLM or llama.cpp.
 - [Factory-AI/eslint-plugin](https://github.com/Factory-AI/eslint-plugin) - Factory&#39;s custom linters
-- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun &#43; Venus &#43; MoltenVK, controllers, CoreAudio sound

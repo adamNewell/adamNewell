@@ -57,8 +57,8 @@
 
 ### ⭐ Recent Stars
 
+- [wrong-nebula/deep-audit-lenses](https://github.com/wrong-nebula/deep-audit-lenses) - Agent Skill for deep cross-domain engineering &amp; formal-methods codebase audits (41 prompts across 7 categories with mandatory verification)
 - [bjacobso/effect-pdf](https://github.com/bjacobso/effect-pdf) - 
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) - Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) - Spec-driven development (SDD) for AI coding assistants.
 - [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) - Ultrafast x86-64 decompiler
-- [DannyMac180/skills](https://github.com/DannyMac180/skills) - AI agent skills created by me: Dan McAteer

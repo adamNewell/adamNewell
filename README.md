@@ -57,8 +57,8 @@
 
 ### ⭐ Recent Stars
 
+- [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI
 - [devinjameson/effect-traits](https://github.com/devinjameson/effect-traits) - 
 - [ibelick/skills](https://github.com/ibelick/skills) - Making things with agents.
 - [wrong-nebula/deep-audit-lenses](https://github.com/wrong-nebula/deep-audit-lenses) - Agent Skill for deep cross-domain engineering &amp; formal-methods codebase audits (41 prompts across 7 categories with mandatory verification)
 - [bjacobso/effect-pdf](https://github.com/bjacobso/effect-pdf) - 
-- [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) - Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns

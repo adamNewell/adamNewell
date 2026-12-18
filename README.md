@@ -41,11 +41,11 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [0xff-ai/ael](https://github.com/0xff-ai/ael) - An open, machine-checked representation of a repository&#39;s intent, architecture, behavior, and reasoning, bound to source code.
 - [adamNewell/claude-mod-images](https://github.com/adamNewell/claude-mod-images) - A Claude Mod that draws pictures in the Claude Code terminal: Read results, MCP tool images and pasted images, over the kitty graphics protocol.
 - [adamNewell/loadout](https://github.com/adamNewell/loadout) - Native macOS menu bar manager for agent skills and MCP servers
 - [adamNewell/claude-cloud-architect](https://github.com/adamNewell/claude-cloud-architect) - Extract and map existing software architecture as structured, queryable component graphs
 - [adamNewell/aws-waf-best-practices](https://github.com/adamNewell/aws-waf-best-practices) - AWS Well-Architected Framework Review and Best Practices Audit
-- [adamNewell/dotfiles](https://github.com/adamNewell/dotfiles) - 
 ### 🌱 My latest projects
 
 - [adamNewell/claude-mod-images](https://github.com/adamNewell/claude-mod-images) - A Claude Mod that draws pictures in the Claude Code terminal: Read results, MCP tool images and pasted images, over the kitty graphics protocol.
@@ -55,6 +55,7 @@
 - [adamNewell/mergerfs-rebalance](https://github.com/adamNewell/mergerfs-rebalance) - 
 ### 🔨 My recent Pull Requests
 
+- [fix(ui): let the document column fill the workspace pane](https://github.com/0xff-ai/ael/pull/145) on [0xff-ai/ael](https://github.com/0xff-ai/ael)
 ### ⭐ Recent Stars
 
 - [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI

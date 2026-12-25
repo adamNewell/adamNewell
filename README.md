@@ -58,8 +58,8 @@
 - [fix(ui): let the document column fill the workspace pane](https://github.com/0xff-ai/ael/pull/145) on [0xff-ai/ael](https://github.com/0xff-ai/ael)
 ### ⭐ Recent Stars
 
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.
 - [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) - Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor.
 - [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD
 - [colinhacks/motherload](https://github.com/colinhacks/motherload) - Import data files from TypeScript, fully typed. Powered by TypeScript 7.1 content mappers.
 - [jlcjak/sonic_camera](https://github.com/jlcjak/sonic_camera) - Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, Cyclone IV E FPGA, single USB-C, coaxial M12 camera. KiCad, CAD, Gerbers, BOM, assembly guide.
-- [yigitkucuk/zerogrep](https://github.com/yigitkucuk/zerogrep) - Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, CodeReview50, PatchlessBench, etc.
